@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Generate one small, tested AliceAI learning project for the current UTC date."""
 import os
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-TODAY = datetime.now(timezone.utc).date()
+TODAY = datetime.now(ZoneInfo("Asia/Manila")).date()
 PROJECTS = [
     {
         "slug": "word-garden", "title": "Word Garden", "track": "Python · text processing",
@@ -126,7 +127,7 @@ def main():
     project = PROJECTS[TODAY.toordinal() % len(PROJECTS)]
     folder = ROOT / "projects" / f"{TODAY.isoformat()}-{project['slug']}"
     if folder.exists():
-        print(f"Already exists: {folder.relative_to(ROOT)}")
+        print(f"project_path=projects/{folder.name}")
         return
     folder.mkdir(parents=True)
     goals = "\n".join(f"- {goal}" for goal in project["goals"])
