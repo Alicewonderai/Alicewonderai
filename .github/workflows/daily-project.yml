@@ -1,6 +1,10 @@
 name: "🌷 AliceAI Daily Project"
 
 on:
+  push:
+    paths:
+      - ".github/workflows/daily-project.yml"
+      - "scripts/generate_daily_project.py"
   schedule:
     # 08:00 Philippines time (UTC+8)
     - cron: "0 0 * * *"
