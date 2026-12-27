@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Generate one small, tested AliceAI learning project for the current UTC date."""
-import os
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -147,11 +146,7 @@ def main():
     entry = f"- [{TODAY.isoformat()} · {project['title']}]({folder.name}/) — {project['summary']}\n"
     if entry not in current:
         index.write_text(current.rstrip() + "\n" + entry, encoding="utf-8")
-    output = f"project_path=projects/{folder.name}\n"
-    if os.environ.get("GITHUB_OUTPUT"):
-        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as handle:
-            handle.write(output)
-    print(output.strip())
+    print(f"project_path=projects/{folder.name}")
 
 if __name__ == "__main__":
     main()
