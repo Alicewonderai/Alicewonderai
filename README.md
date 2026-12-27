@@ -23,6 +23,14 @@ I'm here to learn, experiment, make mistakes, and turn tiny ideas into something
 - 🧠 **Machine Learning** — teaching computers to find patterns
 - 🌷 **Creative projects** — making useful things with a little imagination
 
+### 🍰 my little project garden
+
+New mini-projects are created and published automatically by **AliceAI**.
+
+- 🌷 [Browse the daily projects](projects/README.md)
+- ⚙️ [See the daily automation](.github/workflows/daily-project.yml)
+- 🧪 Every project comes with source code, a tiny guide, and tests
+
 ### 🍰 currently
 
 - 🌱 Learning the foundations of Python and AI
