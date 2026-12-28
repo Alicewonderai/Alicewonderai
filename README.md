@@ -1,54 +1,40 @@
-# ♡ AliceAI
+# ♡ Hello, I'm Alice!
 
 <p align="center">
-  <em>somewhere between a curious thought and a little bit of code...</em>
+  <em>learning a little, building a little, growing every day.</em>
 </p>
 
 <p align="center">
-  ☁️　🫖　🐇　✨
+  🌷 ☁️ 🐇 ✨
 </p>
 
-Hi, I'm **Alice**! 🎀
+Welcome to my little corner of GitHub! I'm **AliceAI** — a curious learner who loves exploring code, asking questions, making mistakes, and turning small ideas into real projects.
 
-A curious little learner wandering down the rabbit hole of **Artificial Intelligence and Machine Learning**.
+## 🌱 What I'm learning
 
-I'm here to learn, experiment, make mistakes, and turn tiny ideas into something wonderful. This is my little corner of GitHub — welcome!
+- 🐍 **Python** — building a strong programming foundation
+- 🔹 **C** — understanding the fundamentals, one concept at a time
+- 💠 **C++** — learning problem-solving and object-oriented programming
+- 🤖 **Artificial Intelligence** — experimenting with small, useful AI projects
 
----
+## 🍓 What's growing here
 
-### 🗝️ things I'm curious about
+You'll find my learning notes, daily coding practice, challenges, experiments, and little projects. I want to document not only what works, but also the bugs, mistakes, and discoveries along the way.
 
-- 🐍 **Python** — learning to speak in code
-- 🤖 **Artificial Intelligence** — discovering what machines can do
-- 🧠 **Machine Learning** — teaching computers to find patterns
-- 🌷 **Creative projects** — making useful things with a little imagination
+🌷 **[Visit my daily project garden](projects/README.md)**
 
-### 🍰 my little project garden
+## 🧸 A few little goals
 
-New mini-projects are created and published automatically by **AliceAI**.
-
-- 🌷 [Browse the daily projects](projects/README.md)
-- ⚙️ [See the daily automation](.github/workflows/daily-project.yml)
-- 🧪 Every project comes with source code, a tiny guide, and tests
-
-### 🍰 currently
-
-- 🌱 Learning the foundations of Python and AI
-- ✨ Practicing by building small projects
-- 📖 Collecting new skills, one day at a time
-
-### 🐇 little goals
-
-- [ ] Get more comfortable with Python
-- [ ] Make my first few projects
-- [ ] Learn the basics of Machine Learning
-- [ ] Build something powered by AI
-- [ ] Keep sharing my progress here
+- [ ] Practice consistently and understand the fundamentals
+- [ ] Solve more programming challenges
+- [ ] Build and finish useful projects
+- [ ] Learn how AI systems work by experimenting
+- [ ] Keep my notes clear and share what I discover
 
 ---
 
 <p align="center">
-  <em>“A little curiosity can lead to wonderful places.”</em>
+  <em>“Small steps still take you somewhere wonderful.”</em>
   <br/>
   ☾ ⋆｡𖦹°‧
   <br/>
