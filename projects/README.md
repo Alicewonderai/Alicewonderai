@@ -6,3 +6,4 @@ New projects are scheduled every day at 08:00 Philippines time. Each project inc
 - [2026-12-28 · Pocket Petal](2026-12-28-pocket-petal/) — Group small expenses by category and calculate the totals.
 - [2026-12-29 · Tiny Recommender](2026-12-29-tiny-recommender/) — Rank books by how many interests they share with a reader.
 - [2026-12-30 · Word Garden](2026-12-30-word-garden/) — Count words, characters, and the most common words in a little piece of text.
+- [2026-12-31 · Tip Sprout](2026-12-31-tip-sprout/) — Calculate a tip and split a bill fairly between friends.
