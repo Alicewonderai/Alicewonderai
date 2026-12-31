@@ -104,6 +104,8 @@ A model response is a proposal, not authorization. Tool permissions must be enfo
 ## Current implementation status
 
 - [x] Existing dependency-free Python chatbot and unit tests.
+- [x] Separate intent classification and response selection in the chatbot.
+- [x] Python CI workflow passing across Python 3.10–3.13.
 - [x] Existing local-first notes prototype.
 - [x] Overall architecture and security principles documented.
 - [ ] Shared application-core interfaces.
