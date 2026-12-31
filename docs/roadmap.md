@@ -9,14 +9,14 @@ The goal is an AI developer assistant that can research, plan, write, test, and 
 - [x] Add unit tests to the chatbot.
 - [x] Start a local-first notes project.
 - [x] Document the overall architecture and stack.
-- [ ] Add continuous integration to the chatbot.
-- [ ] Keep project setup and test instructions current.
+- [x] Add continuous integration to the chatbot.
+- [x] Keep project setup and test instructions current.
 
 **Exit criteria:** existing projects run locally, tests are repeatable, and CI checks changes automatically.
 
 ## Milestone 1 — Clean assistant core
 
-- [ ] Separate intent classification from response selection.
+- [x] Separate intent classification from response selection.
 - [ ] Define typed request and response objects.
 - [ ] Add configurable assistant settings without hard-coded secrets.
 - [ ] Add bounded in-memory conversation context.
