@@ -38,7 +38,7 @@ Security is an architectural requirement, not a final feature. These controls ap
 
 ## Security references
 
-- [OWASP GenAI Security Project — LLM Top 10](https://genai.owasp.org/llm-top-10/)
+- [OWASP GenAI Security Project — LLM Top 10 (2026 release)](https://genai.owasp.org/llm-top-10/)
 - [MITRE ATLAS](https://atlas.mitre.org/)
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 - [NIST AI 600-1: Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)
