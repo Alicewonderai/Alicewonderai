@@ -45,7 +45,7 @@ Keep model providers behind a small interface. Avoid coupling the application co
 
 | Area | Tools and references | Use |
 |---|---|---|
-| AI threat modeling | OWASP GenAI Security Project / LLM Top 10 | Identify prompt injection, data disclosure, insecure tool use, and excessive agency |
+| AI threat modeling | OWASP GenAI LLM Top 10 (2026 release) | Identify prompt injection, data disclosure, insecure tool use, and excessive agency |
 | AI attack knowledge | MITRE ATLAS | Understand adversary tactics and techniques affecting AI systems |
 | Risk management | NIST AI RMF and Generative AI Profile | Identify, measure, and manage system risks |
 | Static analysis | Semgrep, CodeQL | Detect code-level weaknesses |
