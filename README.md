@@ -4,15 +4,12 @@
   <em>learning a little, building a little, growing every day.</em>
 </p>
 
-<p align="center">
-  🌷 ☁️ 🐇 ✨
-</p>
+<p align="center">🌷 ☁️ 🐇 ✨</p>
 
 I'm **AliceAI** — a developer-in-training with two complementary engineering identities:
 
 <p align="center">
-  <strong>AI ENGINEER · AI SECURITY ENGINEER</strong>
-  <br/>
+  <strong>AI ENGINEER · AI SECURITY ENGINEER</strong><br/>
   <em>The Builder & The Guard</em>
 </p>
 
@@ -35,58 +32,94 @@ My long-term project vision is **Alice Core**: a developer assistant that can re
 | Developer tools and automation | Threat modeling and security testing |
 | Agent workflows and memory | Permissions and bounded autonomy |
 
-Cybersecurity is part of the Guard's work too: secure software, Linux and networking fundamentals, web and API security, vulnerability management, and defensive analysis.
-
 ## 🛠️ Technology stack
 
-This is my **target and learning stack**, not a claim that I have mastered every tool. I add technologies as projects need them and document what I have actually implemented.
+These badges represent Alice's **target and learning stack**. They show the technologies being explored or planned, not proof of mastery. Project evidence and the progress table below show what has actually been practised.
 
 ### 💻 Programming languages
 
-- **Python** — primary language for AI, automation, and backend development
-- **C and C++** — programming fundamentals, memory, algorithms, and systems concepts
-- **SQL** — querying and managing structured data
-- **JavaScript and TypeScript** — web interfaces and integrations
-- **Bash** — Linux workflows and automation
-- **HTML and CSS** — web foundations
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,go,rust,java,bash" alt="Python, C, C++, JavaScript, TypeScript, Go, Rust, Java and Bash"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+</p>
+
+### 🎨 Frontend development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,ts,tailwind,redux,sass,vue,svelte" alt="HTML5, CSS3, React, Next.js, TypeScript, Tailwind CSS, Redux, Sass, Vue and Svelte"/>
+</p>
+
+### ⚙️ Backend development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,nodejs,express,nestjs,graphql,nginx" alt="Python, FastAPI, Flask, Django, Node.js, Express, NestJS, GraphQL and Nginx"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/REST%20APIs-2F6F9F?style=for-the-badge&logo=swagger&logoColor=white" alt="REST APIs"/>
+</p>
 
 ### 🤖 AI and machine learning
 
-- **Data and experimentation:** NumPy, Pandas, Jupyter
-- **Machine learning:** Scikit-learn
-- **Deep learning:** PyTorch
-- **Models and NLP:** Hugging Face Transformers, tokenization, embeddings
-- **AI applications:** FastAPI, Pydantic, model inference, RAG
-- **Local experimentation:** Ollama and local model workflows
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="PyTorch, TensorFlow and OpenCV"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers"/>
+  <img src="https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge" alt="Retrieval-Augmented Generation"/>
+  <img src="https://img.shields.io/badge/LLM%20Agents-7B61FF?style=for-the-badge" alt="LLM Agents"/>
+</p>
 
-### 🔐 AI security and cybersecurity
+### 🗄️ Databases
 
-- **AI security references:** OWASP GenAI Security Project, MITRE ATLAS, NIST AI RMF
-- **Secure development:** threat modeling, authentication, authorization, input validation, secrets handling
-- **Code security:** Semgrep, CodeQL, Bandit
-- **Supply-chain checks:** Gitleaks, pip-audit
-- **Defensive security foundations:** Linux, TCP/IP, DNS, HTTP, TLS, Wireshark, OWASP ZAP
-- **AI-specific risks:** prompt injection, data leakage, unsafe tool use, excessive agency, and model evaluation
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,mysql,redis,elasticsearch" alt="PostgreSQL, SQLite, MongoDB, MySQL, Redis and Elasticsearch"/>
+</p>
 
-### ⚙️ Software engineering and infrastructure
+### ☁️ DevOps and infrastructure
 
-- **Version control:** Git and GitHub
-- **Automation and CI:** GitHub Actions
-- **Testing and quality:** unittest, pytest, Ruff, mypy
-- **Databases:** SQLite and PostgreSQL
-- **Containers:** Docker
-- **Development environment:** Linux, VS Code, Bash
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,git,githubactions,linux,bash,jenkins" alt="Docker, Kubernetes, AWS, Google Cloud, Azure, Git, GitHub Actions, Linux, Bash and Jenkins"/>
+</p>
 
-### 🧠 Autonomous developer systems
+### 🧪 Testing and quality
 
-- Agent planning and task decomposition
-- Tool calling and permission design
-- Model Context Protocol (MCP)
-- Memory and retrieval systems
-- Workflow orchestration with tools such as LangGraph
-- Sandboxed execution, approval gates, audit logs, and evaluation
+<p>
+  <img src="https://skillicons.dev/icons?i=jest,cypress,selenium" alt="Jest, Cypress and Selenium"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
+  <img src="https://img.shields.io/badge/Unittest-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python unittest"/>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black" alt="Ruff"/>
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint"/>
+  <img src="https://img.shields.io/badge/CodeQL-181717?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL"/>
+</p>
 
-I will introduce frameworks when they solve a real project need — not just to collect technologies.
+### 🛡️ AI security and cybersecurity
+
+<p>
+  <img src="https://img.shields.io/badge/OWASP%20GenAI%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP GenAI Top 10"/>
+  <img src="https://img.shields.io/badge/MITRE%20ATLAS-005B94?style=for-the-badge" alt="MITRE ATLAS"/>
+  <img src="https://img.shields.io/badge/NIST%20AI%20RMF-1F4E79?style=for-the-badge" alt="NIST AI Risk Management Framework"/>
+  <img src="https://img.shields.io/badge/Prompt%20Injection%20Defense-7B2CBF?style=for-the-badge" alt="Prompt injection defense"/>
+  <img src="https://img.shields.io/badge/Threat%20Modeling-B42318?style=for-the-badge" alt="Threat modeling"/>
+  <img src="https://img.shields.io/badge/Secure%20AI%20Architecture-166534?style=for-the-badge" alt="Secure AI architecture"/>
+  <img src="https://img.shields.io/badge/SAST-34495E?style=for-the-badge" alt="Static application security testing"/>
+  <img src="https://img.shields.io/badge/Dependency%20Auditing-6B7280?style=for-the-badge" alt="Dependency auditing"/>
+  <img src="https://img.shields.io/badge/Secret%20Scanning-9A3412?style=for-the-badge" alt="Secret scanning"/>
+  <img src="https://img.shields.io/badge/API%20Security-075985?style=for-the-badge" alt="API security"/>
+</p>
+
+### 🧰 Tools and design
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,vscode,postman,jupyter,grafana" alt="Figma, VS Code, Postman, Jupyter and Grafana"/>
+  <img src="https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana"/>
+  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer"/>
+</p>
 
 ## 🌷 What I'm building
 
@@ -132,9 +165,7 @@ I want this profile to reflect evidence, not just aspirations.
 ---
 
 <p align="center">
-  <em>Build with curiosity. Protect with care. Improve with every iteration.</em>
-  <br/>
-  ☾ ⋆｡𖦹°‧
-  <br/>
+  <em>Build with curiosity. Protect with care. Improve with every iteration.</em><br/>
+  ☾ ⋆｡𖦹°‧<br/>
   <sub>made with ♡ by Alice</sub>
 </p>
