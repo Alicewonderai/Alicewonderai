@@ -19,7 +19,7 @@ The goal is an AI developer assistant that can research, plan, write, test, and 
 - [x] Separate intent classification from response selection.
 - [ ] Define typed request and response objects.
 - [ ] Add configurable assistant settings without hard-coded secrets.
-- [ ] Add bounded in-memory conversation context.
+- [x] Add bounded in-memory conversation context (implemented as an isolated, tested module; not yet wired into the CLI).
 - [ ] Keep a deterministic offline mode as the baseline.
 - [ ] Add tests for malformed, empty, long, and unexpected input.
 
