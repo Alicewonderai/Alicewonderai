@@ -56,7 +56,7 @@ This is a target design, not a claim that every component is implemented today.
 | Component | Responsibility | Initial implementation |
 |---|---|---|
 | Interface | Receive requests and present results | Existing command-line chatbot |
-| Application core | Coordinate request handling and responses | Small Python modules |
+| Application core | Coordinate request handling and responses | Small Python modules; bounded context module exists but is not wired into the CLI |
 | Model gateway | Normalize calls to an LLM provider | Not implemented; add only when needed |
 | Memory | Store approved project context | Existing local-first Alice Smart Notes is a possible foundation |
 | Tool router | Expose narrowly scoped developer actions | Not implemented |
