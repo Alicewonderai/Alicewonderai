@@ -168,9 +168,9 @@ A few real pieces of the AliceAI ecosystem — small, runnable, and improved in 
 
 | Garden | What grows there |
 |---|---|
-| 🐍 [Python Garden](https://github.com/Alicewonderai/Alice-python-garden) | Python lessons, exercises, and experiments. |
-| 🔹 [C Garden](https://github.com/Alicewonderai/Alice-c-garden) | C programming and systems foundations. |
-| 💠 [C++ Garden](https://github.com/Alicewonderai/Alice-cpp-garden) | C++ practice, algorithms, and object-oriented programming. |
+| 🐍 [Python Garden](https://github.com/Alicewonderai/Alice-python-garden) | Python lessons, exercises, and experiments. [![Daily lesson](https://github.com/Alicewonderai/Alice-python-garden/actions/workflows/daily-lesson.yml/badge.svg)](https://github.com/Alicewonderai/Alice-python-garden/actions/workflows/daily-lesson.yml) |
+| 🔹 [C Garden](https://github.com/Alicewonderai/Alice-c-garden) | C programming and systems foundations. [![Daily lesson](https://github.com/Alicewonderai/Alice-c-garden/actions/workflows/daily-lesson.yml/badge.svg)](https://github.com/Alicewonderai/Alice-c-garden/actions/workflows/daily-lesson.yml) |
+| 💠 [C++ Garden](https://github.com/Alicewonderai/Alice-cpp-garden) | C++ practice, algorithms, and object-oriented programming. [![Daily lesson](https://github.com/Alicewonderai/Alice-cpp-garden/actions/workflows/daily-lesson.yml/badge.svg)](https://github.com/Alicewonderai/Alice-cpp-garden/actions/workflows/daily-lesson.yml) |
 | 🌐 [Alice Web Home](https://github.com/Alicewonderai/Alice-web-home) | Reserved for the future AliceAI website; intentionally still empty. |
 
 ## 🪴 What's growing next
