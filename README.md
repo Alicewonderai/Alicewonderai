@@ -58,7 +58,7 @@ My long-term direction is **Alice Core**, a developer assistant that can researc
 <summary><strong>💻 Languages</strong></summary>
 <br/>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,go,rust,java,bash" alt="Python, C, C++, JavaScript, TypeScript, Go, Rust, Java and Bash"/>
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts,go,rust,java,bash" alt="Python, C, C++, JavaScript, TypeScript, Go, Rust, Java and Bash"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 </details>
@@ -147,7 +147,8 @@ My long-term direction is **Alice Core**, a developer assistant that can researc
 <summary><strong>🧩 Tools &amp; Design</strong></summary>
 <br/>
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,vscode,postman,jupyter,grafana" alt="Figma, VS Code, Postman, Jupyter and Grafana"/>
+  <img src="https://skillicons.dev/icons?i=figma,vscode,postman,grafana" alt="Figma, VS Code, Postman and Grafana"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Kibana-E8478B?style=flat-square&logo=kibana&logoColor=white" alt="Kibana"/>
   <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer"/>
 </p>
