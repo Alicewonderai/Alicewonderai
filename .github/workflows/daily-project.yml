@@ -6,8 +6,8 @@ on:
       - ".github/workflows/daily-project.yml"
       - "scripts/generate_daily_project.py"
   schedule:
-    # 08:00 Philippines time (UTC+8)
-    - cron: "0 0 * * *"
+    # Every day at 08:00 Japan Standard Time (JST, UTC+9).
+    - cron: "0 23 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,8 @@ concurrency:
 jobs:
   create-daily-project:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Tokyo
     steps:
       - name: Check out AliceAI HQ
         uses: actions/checkout@v4
@@ -27,7 +29,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Grow today's project
+      - name: Grow today's project (Japan time)
         id: project
         run: python scripts/generate_daily_project.py >> "$GITHUB_OUTPUT"
       - name: Run project tests
